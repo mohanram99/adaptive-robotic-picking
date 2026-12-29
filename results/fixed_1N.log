@@ -1,0 +1,31 @@
+fingertip 13.5 cm from the wrist | scan height 0.14 m, 2 views | gripper max 10 N, opening 7.0 cm
+detector yolo | force fixed 1.0 N | centre-of-mass re-grasp on
+1. heavy (level 3): seen as heavy (0.96), top 5.1 cm, width 4.3 cm, compact, grasp at 2.5 cm, xy error 2.4 mm
+   slipping at 1.0 N, no stronger grip allowed
+   pick failed: object slips
+2. cup (level 3): seen as cup (0.96), top 7.6 cm, width 4.6 cm, compact, grasp at 3.5 cm, xy error 2.5 mm
+   force/torque: mass 20 g, centre of mass 0.9 cm from the grasp point
+   PICK SUCCESS (rose 8.8 cm, peak finger force 0.5 N)
+   PLACE SUCCESS (off target 0.4 cm, tilt 2 deg)
+3. heavy (level 3): seen as heavy (0.96), top 5.1 cm, width 4.3 cm, compact, grasp at 2.5 cm, xy error 2.4 mm
+   slipping at 1.0 N, no stronger grip allowed
+   pick failed: object slips
+4. cup (level 3): seen as cup (0.96), top 7.6 cm, width 4.6 cm, compact, grasp at 3.5 cm, xy error 2.5 mm
+   force/torque: mass 20 g, centre of mass 0.9 cm from the grasp point
+   PICK SUCCESS (rose 9.0 cm, peak finger force 0.5 N)
+   PLACE SUCCESS (off target 0.5 cm, tilt 1 deg)
+5. heavy (level 3): seen as heavy (0.96), top 5.1 cm, width 4.4 cm, compact, grasp at 2.5 cm, xy error 2.2 mm
+   slipping at 1.0 N, no stronger grip allowed
+   pick failed: object slips
+6. cup (level 3): seen as cup (0.96), top 7.6 cm, width 4.6 cm, compact, grasp at 3.5 cm, xy error 2.4 mm
+   force/torque: mass 20 g, centre of mass 1.0 cm from the grasp point
+   PICK SUCCESS (rose 9.0 cm, peak finger force 0.5 N)
+   PLACE SUCCESS (off target 0.3 cm, tilt 1 deg)
+==========================================================================================
+object        lvl   n recognised picked placed crushed re-grasp grip N       mass g
+heavy           3   3          3      0      0       0        0    1.0            -
+cup             3   3          3      3      3       0        0    1.0        20/20
+total 6 trials: recognised 6, picked 3, placed 3, crushed 0
+failures by stage: slip 3
+(mass g = measured/true)
+saved: results/fixed_1N.csv

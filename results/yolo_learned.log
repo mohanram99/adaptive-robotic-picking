@@ -1,0 +1,493 @@
+fingertip 13.5 cm from the wrist | scan height 0.14 m, 2 views | gripper max 10 N, opening 7.0 cm
+detector yolo | force adaptive | centre-of-mass re-grasp on | grasp grconvnet
+1. cube (level 1): seen as cube (0.94), top 4.6 cm, width 3.8 cm, compact, grasp at 2.3 cm, xy error 1.6 mm
+   learned grasp (GR-ConvNet): quality 0.44, 13 mm from the analytic point, object 4.0 cm between the fingers
+   weight 0.49 N -> put down, grip again at 2.9 N
+   force/torque: mass 50 g, centre of mass 1.4 cm from the grasp point
+   re-grasp 1.4 cm closer to the centre of mass
+   force/torque: mass 50 g, centre of mass 0.1 cm from the grasp point
+   PICK SUCCESS (rose 8.8 cm, peak finger force 1.5 N)
+   PLACE SUCCESS (off target 0.6 cm, tilt 2 deg)
+2. can (level 1): seen as can (0.97), top 6.6 cm, width 4.4 cm, compact, grasp at 3.1 cm, xy error 2.1 mm
+   learned grasp (GR-ConvNet): quality 0.42, 21 mm from the analytic point, object 4.5 cm between the fingers
+   weight 0.49 N -> put down, grip again at 2.9 N
+   force/torque: mass 50 g, centre of mass 1.4 cm from the grasp point
+   re-grasp 1.4 cm closer to the centre of mass
+   force/torque: mass 50 g, centre of mass 0.2 cm from the grasp point
+   PICK SUCCESS (rose 8.8 cm, peak finger force 1.5 N)
+   PLACE SUCCESS (off target 0.6 cm, tilt 2 deg)
+3. bottle (level 1): seen as bottle (0.95), top 10.3 cm, width 3.9 cm, compact, grasp at 4.6 cm, xy error 2.7 mm
+   learned grasp (GR-ConvNet): quality 0.31, 15 mm from the analytic point, object 4.0 cm between the fingers
+   weight 0.35 N -> put down, grip again at 2.1 N
+   force/torque: mass 36 g, centre of mass 2.1 cm from the grasp point
+   re-grasp 2.1 cm closer to the centre of mass
+   force/torque: mass 104 g, centre of mass 1.8 cm from the grasp point
+   slipped 79 mm while lifting -> put down, grip 5.3 N, lift again
+   slipped 74 mm while lifting -> put down, grip 10.0 N, lift again
+   PICK FAILED (rose -1.2 cm, peak finger force 5.5 N)
+4. marker (level 2): seen as marker (0.98), top 9.6 cm, width 2.2 cm, compact, grasp at 4.3 cm, xy error 2.5 mm
+   learned grasp (GR-ConvNet): quality 0.92, 5 mm from the analytic point, object 2.5 cm between the fingers
+   weight 0.19 N -> put down, grip again at 1.2 N
+   force/torque: mass 20 g, centre of mass 0.4 cm from the grasp point
+   PICK SUCCESS (rose 8.9 cm, peak finger force 0.6 N)
+   PLACE SUCCESS (off target 0.4 cm, tilt 3 deg)
+5. ball (level 2): seen as ball (0.94), top 5.4 cm, width 3.6 cm, compact, grasp at 2.6 cm, xy error 4.6 mm
+   learned grasp (GR-ConvNet): quality 0.70, 22 mm from the analytic point, object 3.3 cm between the fingers
+   weight 0.39 N -> put down, grip again at 2.3 N
+   force/torque: mass 40 g, centre of mass 1.8 cm from the grasp point
+   re-grasp 1.8 cm closer to the centre of mass
+   force/torque: mass 0 g, centre of mass 1.9 cm from the grasp point
+   slipped 337 mm while lifting -> put down, grip 5.9 N, lift again
+   slipped 335 mm while lifting -> put down, grip 10.0 N, lift again
+   PICK FAILED (rose -0.4 cm, peak finger force 1.2 N)
+6. bar (level 2): seen as bar (0.94), top 3.6 cm, width 3.0 cm, elongated, grasp at 2.1 cm, xy error 6.9 mm
+   learned grasp (GR-ConvNet): quality 1.15, 26 mm from the analytic point, object 3.7 cm between the fingers
+   weight 0.59 N -> put down, grip again at 3.5 N
+   force/torque: mass 60 g, centre of mass 1.3 cm from the grasp point
+   re-grasp 1.3 cm closer to the centre of mass
+   force/torque: mass 60 g, centre of mass 0.4 cm from the grasp point
+   PICK SUCCESS (rose 8.8 cm, peak finger force 4.1 N)
+   PLACE SUCCESS (off target 0.6 cm, tilt 3 deg)
+7. lying_can (level 2): seen as lying_can (0.98), top 4.6 cm, width 3.5 cm, elongated, grasp at 2.3 cm, xy error 3.5 mm
+   learned grasp (GR-ConvNet): quality 1.12, 42 mm from the analytic point, object 4.3 cm between the fingers
+   slip 18 mm -> squeeze harder: 2.5 N
+   weight 0.49 N -> put down, grip again at 2.9 N
+   force/torque: mass 50 g, centre of mass 4.4 cm from the grasp point
+   re-grasp 4.4 cm closer to the centre of mass
+   force/torque: mass 0 g, centre of mass 13.0 cm from the grasp point
+   slipped 264 mm while lifting -> put down, grip 7.3 N, lift again
+   slipped 262 mm while lifting -> put down, grip 10.0 N, lift again
+   PICK FAILED (rose -0.4 cm, peak finger force 1.6 N)
+8. heavy (level 3): seen as heavy (0.97), top 5.1 cm, width 4.3 cm, compact, grasp at 2.5 cm, xy error 2.4 mm
+   learned grasp (GR-ConvNet): quality 0.41, 20 mm from the analytic point, object 4.7 cm between the fingers
+   slip 14 mm -> squeeze harder: 2.5 N
+   slip 9 mm -> squeeze harder: 6.2 N
+   weight 5.88 N -> put down, grip again at 10.0 N
+   force/torque: mass 600 g, centre of mass 1.3 cm from the grasp point
+   re-grasp 1.3 cm closer to the centre of mass
+   force/torque: mass 600 g, centre of mass 0.1 cm from the grasp point
+   PICK SUCCESS (rose 8.0 cm, peak finger force 5.1 N)
+   PLACE SUCCESS (off target 1.2 cm, tilt 1 deg)
+9. weighted_bar (level 3): seen as weighted_bar (0.94), top 4.6 cm, width 2.9 cm, elongated, grasp at 2.3 cm, xy error 2.8 mm
+   learned grasp (GR-ConvNet): quality 1.12, 29 mm from the analytic point, object 3.6 cm between the fingers
+   slip 11 mm -> squeeze harder: 2.5 N
+   weight 2.33 N -> put down, grip again at 10.0 N
+   force/torque: mass 390 g, centre of mass 6.9 cm from the grasp point
+   re-grasp 6.9 cm closer to the centre of mass
+   force/torque: mass 390 g, centre of mass 0.1 cm from the grasp point
+   PICK SUCCESS (rose 8.5 cm, peak finger force 5.0 N)
+   PLACE SUCCESS (off target 1.0 cm, tilt 1 deg)
+10. cup (level 3): seen as cup (0.96), top 7.6 cm, width 4.6 cm, compact, grasp at 3.5 cm, xy error 2.5 mm
+   learned grasp (GR-ConvNet): quality 0.29, 18 mm from the analytic point, object 4.6 cm between the fingers
+   weight 0.19 N -> put down, grip again at 1.2 N
+   force/torque: mass 20 g, centre of mass 2.1 cm from the grasp point
+   re-grasp 2.1 cm closer to the centre of mass
+   force/torque: mass 20 g, centre of mass 0.1 cm from the grasp point
+   PICK SUCCESS (rose 8.8 cm, peak finger force 0.6 N)
+   PLACE SUCCESS (off target 0.4 cm, tilt 2 deg)
+11. star (level 4): seen as star (0.95), top 2.6 cm, width 4.4 cm, compact, grasp at 2.1 cm, xy error 1.8 mm
+   learned grasp (GR-ConvNet): quality 0.88, 21 mm from the analytic point, object 3.4 cm between the fingers
+   slip 6 mm -> squeeze harder: 2.5 N
+   weight 0.93 N -> put down, grip again at 5.6 N
+   force/torque: mass 123 g, centre of mass 2.2 cm from the grasp point
+   re-grasp 2.2 cm closer to the centre of mass
+   force/torque: mass 144 g, centre of mass 7.5 cm from the grasp point
+   slipped 70 mm while lifting -> put down, grip 10.0 N, lift again
+   PICK FAILED (rose 0.1 cm, peak finger force 13.0 N)
+12. dumbbell (level 4): seen as dumbbell (0.98), top 4.6 cm, width 3.2 cm, elongated, grasp at 2.3 cm, xy error 2.3 mm
+   learned grasp (GR-ConvNet): quality 1.09, 61 mm from the analytic point, object 3.5 cm between the fingers
+   slip 15 mm -> squeeze harder: 2.5 N
+   slip 8 mm -> squeeze harder: 6.2 N
+   slip 7 mm -> squeeze harder: 10.0 N
+   weight 2.77 N -> put down, grip again at 10.0 N
+   force/torque: mass 271 g, centre of mass 4.5 cm from the grasp point
+   re-grasp 4.5 cm closer to the centre of mass
+   force/torque: mass 420 g, centre of mass 0.8 cm from the grasp point
+   PICK SUCCESS (rose 7.9 cm, peak finger force 5.1 N)
+   PLACE FAILED (off target 0.4 cm, tilt 27 deg)
+13. mug (level 4): seen as mug (0.97), top 7.6 cm, width 6.0 cm, compact, grasp at 3.5 cm, xy error 2.6 mm
+   learned grasp (GR-ConvNet): quality 0.98, 33 mm from the analytic point, object 1.6 cm between the fingers
+   slip 14 mm -> squeeze harder: 2.5 N
+   slip 7 mm -> squeeze harder: 6.2 N
+   weight 1.17 N -> put down, grip again at 7.0 N
+   force/torque: mass 119 g, centre of mass 3.3 cm from the grasp point
+   re-grasp 3.3 cm closer to the centre of mass
+   force/torque: mass 120 g, centre of mass 0.5 cm from the grasp point
+   PICK SUCCESS (rose 8.6 cm, peak finger force 48.7 N)
+   PLACE SUCCESS (off target 0.6 cm, tilt 2 deg)
+14. l_bracket (level 4): seen as l_bracket (0.96), top 3.0 cm, width 5.6 cm, elongated, grasp at 2.1 cm, xy error 13.9 mm
+   learned grasp (GR-ConvNet): quality 1.06, 22 mm from the analytic point, object 2.6 cm between the fingers
+   weight 0.88 N -> put down, grip again at 5.3 N
+   force/torque: mass 90 g, centre of mass 2.0 cm from the grasp point
+   re-grasp 2.0 cm closer to the centre of mass
+   force/torque: mass 90 g, centre of mass 1.1 cm from the grasp point
+   PICK SUCCESS (rose 8.7 cm, peak finger force 3.1 N)
+   PLACE SUCCESS (off target 0.4 cm, tilt 2 deg)
+15. rock (level 4): seen as rock (0.81), top 2.6 cm, width 2.5 cm, elongated, grasp at 2.1 cm, xy error 4.9 mm
+   learned grasp (GR-ConvNet): quality 0.91, 10 mm from the analytic point, object 2.3 cm between the fingers
+   weight 1.47 N -> put down, grip again at 8.8 N
+   force/torque: mass 150 g, centre of mass 0.8 cm from the grasp point
+   PICK SUCCESS (rose 8.3 cm, peak finger force 4.3 N)
+   PLACE SUCCESS (off target 0.8 cm, tilt 3 deg)
+16. pyramid (level 4): seen as pyramid (0.93), top 4.7 cm, width 4.9 cm, compact, grasp at 2.4 cm, xy error 2.6 mm
+   learned grasp (GR-ConvNet): quality 0.80, 17 mm from the analytic point, object 5.1 cm between the fingers
+   slip 13 mm -> squeeze harder: 2.5 N
+   weight 0.98 N -> put down, grip again at 5.9 N
+   force/torque: mass 100 g, centre of mass 1.5 cm from the grasp point
+   re-grasp 1.5 cm closer to the centre of mass
+   force/torque: mass 100 g, centre of mass 0.0 cm from the grasp point
+   PICK SUCCESS (rose 8.5 cm, peak finger force 3.3 N)
+   PLACE SUCCESS (off target 0.6 cm, tilt 3 deg)
+17. wedge (level 4): seen as wedge (0.94), top 4.6 cm, width 5.5 cm, elongated, grasp at 2.3 cm, xy error 22.7 mm
+   learned grasp (GR-ConvNet): quality 1.16, 8 mm from the analytic point, object 4.5 cm between the fingers
+   slip 13 mm -> squeeze harder: 2.5 N
+   slip 13 mm -> squeeze harder: 6.2 N
+   force/torque: mass 100 g, centre of mass 1.7 cm from the grasp point
+   re-grasp 1.7 cm closer to the centre of mass
+   force/torque: mass 100 g, centre of mass 0.1 cm from the grasp point
+   PICK SUCCESS (rose 8.8 cm, peak finger force 18.3 N)
+   PLACE SUCCESS (off target 0.5 cm, tilt 3 deg)
+18. banana (level 4): seen as banana (0.96), top 3.0 cm, width 3.8 cm, elongated, grasp at 2.1 cm, xy error 4.1 mm
+   learned grasp (GR-ConvNet): quality 1.07, 27 mm from the analytic point, object 2.8 cm between the fingers
+   slip 10 mm -> squeeze harder: 2.5 N
+   weight 1.18 N -> put down, grip again at 7.1 N
+   force/torque: mass 120 g, centre of mass 2.3 cm from the grasp point
+   re-grasp 2.3 cm closer to the centre of mass
+   force/torque: mass 120 g, centre of mass 1.0 cm from the grasp point
+   PICK SUCCESS (rose 8.6 cm, peak finger force 4.6 N)
+   PLACE SUCCESS (off target 0.7 cm, tilt 2 deg)
+19. ring (level 4): seen as ring (0.97), top 1.8 cm, width 4.5 cm, compact, grasp at 2.1 cm, xy error 2.2 mm
+   learned grasp (GR-ConvNet): quality 1.02, 18 mm from the analytic point, object 4.6 cm between the fingers
+   weight 0.78 N -> put down, grip again at 4.7 N
+   force/torque: mass 80 g, centre of mass 1.4 cm from the grasp point
+   re-grasp 1.4 cm closer to the centre of mass
+   force/torque: mass 80 g, centre of mass 0.2 cm from the grasp point
+   PICK SUCCESS (rose 8.7 cm, peak finger force 2.3 N)
+   PLACE SUCCESS (off target 0.6 cm, tilt 3 deg)
+20. cube (level 1): seen as cube (0.95), top 4.6 cm, width 3.9 cm, compact, grasp at 2.3 cm, xy error 2.3 mm
+   learned grasp (GR-ConvNet): quality 0.47, 13 mm from the analytic point, object 4.2 cm between the fingers
+   weight 0.49 N -> put down, grip again at 2.9 N
+   force/torque: mass 50 g, centre of mass 1.5 cm from the grasp point
+   re-grasp 1.5 cm closer to the centre of mass
+   force/torque: mass 50 g, centre of mass 0.0 cm from the grasp point
+   PICK SUCCESS (rose 8.8 cm, peak finger force 1.5 N)
+   PLACE SUCCESS (off target 0.6 cm, tilt 2 deg)
+21. can (level 1): seen as can (0.96), top 6.6 cm, width 4.4 cm, compact, grasp at 3.1 cm, xy error 2.0 mm
+   learned grasp (GR-ConvNet): quality 0.43, 17 mm from the analytic point, object 4.4 cm between the fingers
+   weight 0.49 N -> put down, grip again at 2.9 N
+   force/torque: mass 50 g, centre of mass 2.0 cm from the grasp point
+   re-grasp 2.0 cm closer to the centre of mass
+   force/torque: mass 50 g, centre of mass 0.0 cm from the grasp point
+   PICK SUCCESS (rose 8.8 cm, peak finger force 1.6 N)
+   PLACE SUCCESS (off target 0.6 cm, tilt 2 deg)
+22. bottle (level 1): seen as bottle (0.96), top 10.3 cm, width 3.9 cm, compact, grasp at 4.6 cm, xy error 2.9 mm
+   learned grasp (GR-ConvNet): quality 0.33, 15 mm from the analytic point, object 4.0 cm between the fingers
+   no reachable grasp
+23. marker (level 2): seen as marker (0.96), top 9.6 cm, width 2.2 cm, compact, grasp at 4.3 cm, xy error 2.4 mm
+   learned grasp (GR-ConvNet): quality 0.95, 5 mm from the analytic point, object 2.4 cm between the fingers
+   weight 0.19 N -> put down, grip again at 1.2 N
+   force/torque: mass 20 g, centre of mass 0.5 cm from the grasp point
+   PICK SUCCESS (rose 8.9 cm, peak finger force 0.6 N)
+   PLACE SUCCESS (off target 0.6 cm, tilt 3 deg)
+24. ball (level 2): seen as ball (0.93), top 5.4 cm, width 3.8 cm, compact, grasp at 2.6 cm, xy error 3.6 mm
+   learned grasp (GR-ConvNet): quality 0.52, 21 mm from the analytic point, object 3.8 cm between the fingers
+   slip 14 mm -> squeeze harder: 2.5 N
+   force/torque: mass 40 g, centre of mass 1.3 cm from the grasp point
+   re-grasp 1.3 cm closer to the centre of mass
+   force/torque: mass 0 g, centre of mass 10.1 cm from the grasp point
+   slipped 181 mm while lifting -> put down, grip 6.2 N, lift again
+   slipped 273 mm while lifting -> put down, grip 10.0 N, lift again
+   PICK FAILED (rose -0.4 cm, peak finger force 1.7 N)
+25. bar (level 2): seen as bar (0.94), top 3.6 cm, width 2.9 cm, elongated, grasp at 2.1 cm, xy error 0.8 mm
+   learned grasp (GR-ConvNet): quality 0.97, 43 mm from the analytic point, object 3.6 cm between the fingers
+   weight 0.59 N -> put down, grip again at 3.5 N
+   force/torque: mass 60 g, centre of mass 4.1 cm from the grasp point
+   re-grasp 4.1 cm closer to the centre of mass
+   force/torque: mass 60 g, centre of mass 0.3 cm from the grasp point
+   PICK SUCCESS (rose 8.8 cm, peak finger force 1.8 N)
+   PLACE SUCCESS (off target 0.6 cm, tilt 1 deg)
+26. lying_can (level 2): seen as lying_can (0.98), top 4.6 cm, width 3.6 cm, elongated, grasp at 2.3 cm, xy error 2.3 mm
+   learned grasp (GR-ConvNet): quality 1.09, 42 mm from the analytic point, object 4.2 cm between the fingers
+   weight 0.49 N -> put down, grip again at 2.9 N
+   force/torque: mass 50 g, centre of mass 4.2 cm from the grasp point
+   re-grasp 4.2 cm closer to the centre of mass
+   force/torque: mass 0 g, centre of mass 9.0 cm from the grasp point
+   slipped 269 mm while lifting -> put down, grip 7.3 N, lift again
+   slipped 266 mm while lifting -> put down, grip 10.0 N, lift again
+   PICK FAILED (rose -0.4 cm, peak finger force 1.7 N)
+27. heavy (level 3): seen as heavy (0.96), top 5.1 cm, width 4.3 cm, compact, grasp at 2.5 cm, xy error 2.4 mm
+   learned grasp (GR-ConvNet): quality 0.44, 14 mm from the analytic point, object 4.5 cm between the fingers
+   slip 14 mm -> squeeze harder: 2.5 N
+   slip 9 mm -> squeeze harder: 6.2 N
+   weight 5.88 N -> put down, grip again at 10.0 N
+   force/torque: mass 600 g, centre of mass 1.5 cm from the grasp point
+   re-grasp 1.5 cm closer to the centre of mass
+   force/torque: mass 600 g, centre of mass 0.2 cm from the grasp point
+   PICK SUCCESS (rose 7.8 cm, peak finger force 5.0 N)
+   PLACE SUCCESS (off target 1.1 cm, tilt 1 deg)
+28. weighted_bar (level 3): seen as weighted_bar (0.97), top 4.6 cm, width 2.9 cm, elongated, grasp at 2.3 cm, xy error 2.3 mm
+   learned grasp (GR-ConvNet): quality 1.02, 57 mm from the analytic point, object 3.6 cm between the fingers
+   slip 10 mm -> squeeze harder: 2.5 N
+   slip 8 mm -> squeeze harder: 6.2 N
+   slip 6 mm -> squeeze harder: 10.0 N
+   weight 3.82 N -> put down, grip again at 10.0 N
+   force/torque: mass 390 g, centre of mass 10.1 cm from the grasp point
+   re-grasp 10.1 cm closer to the centre of mass
+   force/torque: mass 390 g, centre of mass 0.3 cm from the grasp point
+   PICK SUCCESS (rose 8.0 cm, peak finger force 5.0 N)
+   PLACE SUCCESS (off target 0.9 cm, tilt 1 deg)
+29. cup (level 3): seen as cup (0.98), top 7.6 cm, width 4.6 cm, compact, grasp at 3.5 cm, xy error 2.5 mm
+   learned grasp (GR-ConvNet): quality 0.31, 17 mm from the analytic point, object 4.8 cm between the fingers
+   weight 0.19 N -> put down, grip again at 1.2 N
+   force/torque: mass 20 g, centre of mass 1.9 cm from the grasp point
+   re-grasp 1.9 cm closer to the centre of mass
+   force/torque: mass 20 g, centre of mass 0.1 cm from the grasp point
+   PICK SUCCESS (rose 9.0 cm, peak finger force 0.6 N)
+   PLACE SUCCESS (off target 0.4 cm, tilt 2 deg)
+30. star (level 4): seen as star (0.94), top 2.6 cm, width 4.3 cm, compact, grasp at 2.1 cm, xy error 1.9 mm
+   learned grasp (GR-ConvNet): quality 0.86, 20 mm from the analytic point, object 1.4 cm between the fingers
+   slip 8 mm -> squeeze harder: 2.5 N
+   weight 1.18 N -> put down, grip again at 7.1 N
+   force/torque: mass 120 g, centre of mass 2.4 cm from the grasp point
+   re-grasp 2.4 cm closer to the centre of mass
+   force/torque: mass 120 g, centre of mass 0.1 cm from the grasp point
+   PICK SUCCESS (rose 8.7 cm, peak finger force 3.6 N)
+   PLACE SUCCESS (off target 0.7 cm, tilt 1 deg)
+31. dumbbell (level 4): seen as dumbbell (0.95), top 4.6 cm, width 3.2 cm, elongated, grasp at 2.3 cm, xy error 4.9 mm
+   learned grasp (GR-ConvNet): quality 1.08, 63 mm from the analytic point, object 3.2 cm between the fingers
+   slip 13 mm -> squeeze harder: 2.5 N
+   slip 6 mm -> squeeze harder: 6.2 N
+   weight 2.44 N -> put down, grip again at 10.0 N
+   force/torque: mass 268 g, centre of mass 5.8 cm from the grasp point
+   re-grasp 5.8 cm closer to the centre of mass
+   force/torque: mass 0 g, centre of mass 8.8 cm from the grasp point
+   PICK FAILED (rose 0.1 cm, peak finger force 5.0 N)
+32. mug (level 4): seen as mug (0.97), top 7.6 cm, width 6.0 cm, compact, grasp at 3.5 cm, xy error 1.6 mm
+   learned grasp (GR-ConvNet): quality 0.98, 30 mm from the analytic point, object 2.6 cm between the fingers
+   weight 1.18 N -> put down, grip again at 7.1 N
+   force/torque: mass 120 g, centre of mass 2.0 cm from the grasp point
+   re-grasp 2.0 cm closer to the centre of mass
+   force/torque: mass 120 g, centre of mass 0.4 cm from the grasp point
+   PICK SUCCESS (rose 8.7 cm, peak finger force 3.5 N)
+   PLACE SUCCESS (off target 0.6 cm, tilt 2 deg)
+33. l_bracket (level 4): seen as l_bracket (0.92), top 3.0 cm, width 5.7 cm, elongated, grasp at 2.1 cm, xy error 13.4 mm
+   learned grasp (GR-ConvNet): quality 1.07, 10 mm from the analytic point, object 2.3 cm between the fingers
+   weight 0.88 N -> put down, grip again at 5.3 N
+   force/torque: mass 90 g, centre of mass 1.3 cm from the grasp point
+   re-grasp 1.3 cm closer to the centre of mass
+   force/torque: mass 90 g, centre of mass 0.6 cm from the grasp point
+   PICK SUCCESS (rose 8.8 cm, peak finger force 5.6 N)
+   PLACE SUCCESS (off target 0.1 cm, tilt 1 deg)
+34. rock (level 4): seen as rock (0.77), top 2.6 cm, width 2.5 cm, compact, grasp at 2.1 cm, xy error 6.1 mm
+   learned grasp (GR-ConvNet): quality 0.87, 14 mm from the analytic point, object 2.6 cm between the fingers
+   weight 1.47 N -> put down, grip again at 8.8 N
+   force/torque: mass 150 g, centre of mass 1.1 cm from the grasp point
+   PICK SUCCESS (rose 8.4 cm, peak finger force 4.5 N)
+   PLACE SUCCESS (off target 0.7 cm, tilt 2 deg)
+35. pyramid (level 4): seen as pyramid (0.96), top 4.7 cm, width 4.8 cm, compact, grasp at 2.4 cm, xy error 2.7 mm
+   learned grasp (GR-ConvNet): quality 0.75, 17 mm from the analytic point, object 5.0 cm between the fingers
+   slip 18 mm -> squeeze harder: 2.5 N
+   weight 0.98 N -> put down, grip again at 5.9 N
+   force/torque: mass 100 g, centre of mass 1.4 cm from the grasp point
+   re-grasp 1.4 cm closer to the centre of mass
+   force/torque: mass 100 g, centre of mass 0.1 cm from the grasp point
+   PICK SUCCESS (rose 8.7 cm, peak finger force 3.7 N)
+   PLACE SUCCESS (off target 0.6 cm, tilt 3 deg)
+36. wedge (level 4): seen as wedge (0.98), top 4.6 cm, width 5.5 cm, elongated, grasp at 2.3 cm, xy error 21.1 mm
+   learned grasp (GR-ConvNet): quality 1.04, 12 mm from the analytic point, object 4.5 cm between the fingers
+   weight 0.98 N -> put down, grip again at 5.9 N
+   force/torque: mass 100 g, centre of mass 1.9 cm from the grasp point
+   re-grasp 1.9 cm closer to the centre of mass
+   force/torque: mass 100 g, centre of mass 0.3 cm from the grasp point
+   PICK SUCCESS (rose 8.6 cm, peak finger force 2.9 N)
+   PLACE SUCCESS (off target 0.6 cm, tilt 2 deg)
+37. banana (level 4): seen as banana (0.97), top 3.0 cm, width 3.7 cm, elongated, grasp at 2.1 cm, xy error 4.6 mm
+   learned grasp (GR-ConvNet): quality 1.03, 38 mm from the analytic point, object 3.0 cm between the fingers
+   slip 8 mm -> squeeze harder: 2.5 N
+   weight 1.18 N -> put down, grip again at 7.1 N
+   force/torque: mass 120 g, centre of mass 2.5 cm from the grasp point
+   re-grasp 2.5 cm closer to the centre of mass
+   force/torque: mass 120 g, centre of mass 0.9 cm from the grasp point
+   PICK SUCCESS (rose 8.5 cm, peak finger force 7.7 N)
+   PLACE SUCCESS (off target 0.6 cm, tilt 3 deg)
+38. ring (level 4): seen as ring (0.96), top 1.8 cm, width 4.5 cm, compact, grasp at 2.1 cm, xy error 2.0 mm
+   learned grasp (GR-ConvNet): quality 1.01, 18 mm from the analytic point, object 4.5 cm between the fingers
+   weight 0.78 N -> put down, grip again at 4.7 N
+   force/torque: mass 80 g, centre of mass 1.1 cm from the grasp point
+   PICK SUCCESS (rose 8.8 cm, peak finger force 2.4 N)
+   PLACE SUCCESS (off target 0.6 cm, tilt 3 deg)
+39. cube (level 1): seen as cube (0.93), top 4.6 cm, width 3.9 cm, compact, grasp at 2.3 cm, xy error 2.2 mm
+   learned grasp (GR-ConvNet): quality 0.47, 15 mm from the analytic point, object 4.2 cm between the fingers
+   weight 0.49 N -> put down, grip again at 2.9 N
+   force/torque: mass 50 g, centre of mass 0.8 cm from the grasp point
+   PICK SUCCESS (rose 8.8 cm, peak finger force 1.5 N)
+   PLACE SUCCESS (off target 0.6 cm, tilt 2 deg)
+40. can (level 1): seen as can (0.96), top 6.6 cm, width 4.4 cm, compact, grasp at 3.1 cm, xy error 2.4 mm
+   learned grasp (GR-ConvNet): quality 0.44, 21 mm from the analytic point, object 4.5 cm between the fingers
+   weight 0.49 N -> put down, grip again at 2.9 N
+   force/torque: mass 50 g, centre of mass 1.4 cm from the grasp point
+   re-grasp 1.4 cm closer to the centre of mass
+   force/torque: mass 50 g, centre of mass 0.2 cm from the grasp point
+   PICK SUCCESS (rose 8.8 cm, peak finger force 1.5 N)
+   PLACE SUCCESS (off target 0.6 cm, tilt 2 deg)
+41. bottle (level 1): seen as bottle (0.97), top 10.3 cm, width 3.9 cm, compact, grasp at 4.6 cm, xy error 2.3 mm
+   learned grasp (GR-ConvNet): quality 0.70, 21 mm from the analytic point, object 4.0 cm between the fingers
+   weight 0.35 N -> put down, grip again at 2.1 N
+   force/torque: mass 36 g, centre of mass 1.3 cm from the grasp point
+   re-grasp 1.3 cm closer to the centre of mass
+   force/torque: mass 36 g, centre of mass 0.1 cm from the grasp point
+   PICK SUCCESS (rose 8.8 cm, peak finger force 1.1 N)
+   PLACE SUCCESS (off target 0.6 cm, tilt 3 deg)
+42. marker (level 2): seen as marker (0.96), top 9.6 cm, width 2.2 cm, compact, grasp at 4.3 cm, xy error 2.2 mm
+   learned grasp (GR-ConvNet): quality 0.93, 5 mm from the analytic point, object 2.5 cm between the fingers
+   weight 0.20 N -> put down, grip again at 1.2 N
+   force/torque: mass 20 g, centre of mass 0.4 cm from the grasp point
+   PICK SUCCESS (rose 8.9 cm, peak finger force 0.6 N)
+   PLACE SUCCESS (off target 0.3 cm, tilt 2 deg)
+43. ball (level 2): seen as ball (0.95), top 5.4 cm, width 3.8 cm, compact, grasp at 2.6 cm, xy error 3.3 mm
+   learned grasp (GR-ConvNet): quality 0.52, 22 mm from the analytic point, object 3.8 cm between the fingers
+   slip 9 mm -> squeeze harder: 2.5 N
+   force/torque: mass 40 g, centre of mass 1.8 cm from the grasp point
+   re-grasp 1.8 cm closer to the centre of mass
+   force/torque: mass 0 g, centre of mass 4.5 cm from the grasp point
+   slipped 331 mm while lifting -> put down, grip 6.2 N, lift again
+   slipped 329 mm while lifting -> put down, grip 10.0 N, lift again
+   PICK FAILED (rose -0.4 cm, peak finger force 1.3 N)
+44. bar (level 2): seen as bar (0.91), top 3.6 cm, width 2.9 cm, elongated, grasp at 2.1 cm, xy error 1.3 mm
+   learned grasp (GR-ConvNet): quality 1.02, 64 mm from the analytic point, object 3.5 cm between the fingers
+   weight 0.59 N -> put down, grip again at 3.5 N
+   force/torque: mass 60 g, centre of mass 5.7 cm from the grasp point
+   re-grasp 5.7 cm closer to the centre of mass
+   force/torque: mass 60 g, centre of mass 0.3 cm from the grasp point
+   PICK SUCCESS (rose 8.8 cm, peak finger force 1.8 N)
+   PLACE SUCCESS (off target 0.6 cm, tilt 2 deg)
+45. lying_can (level 2): seen as lying_can (0.95), top 4.6 cm, width 3.7 cm, elongated, grasp at 2.3 cm, xy error 1.2 mm
+   learned grasp (GR-ConvNet): quality 0.98, 46 mm from the analytic point, object 4.5 cm between the fingers
+   weight 0.49 N -> put down, grip again at 2.9 N
+   force/torque: mass 50 g, centre of mass 4.0 cm from the grasp point
+   re-grasp 4.0 cm closer to the centre of mass
+   force/torque: mass 0 g, centre of mass 2.4 cm from the grasp point
+   slipped 251 mm while lifting -> put down, grip 7.3 N, lift again
+   slipped 249 mm while lifting -> put down, grip 10.0 N, lift again
+   PICK FAILED (rose -0.4 cm, peak finger force 1.5 N)
+46. heavy (level 3): seen as heavy (0.96), top 5.1 cm, width 4.4 cm, compact, grasp at 2.5 cm, xy error 2.2 mm
+   learned grasp (GR-ConvNet): quality 0.40, 17 mm from the analytic point, object 4.6 cm between the fingers
+   slip 14 mm -> squeeze harder: 2.5 N
+   slip 8 mm -> squeeze harder: 6.2 N
+   weight 5.88 N -> put down, grip again at 10.0 N
+   force/torque: mass 600 g, centre of mass 1.1 cm from the grasp point
+   PICK SUCCESS (rose 7.6 cm, peak finger force 5.0 N)
+   PLACE SUCCESS (off target 1.1 cm, tilt 1 deg)
+47. weighted_bar (level 3): seen as weighted_bar (0.94), top 4.6 cm, width 2.9 cm, elongated, grasp at 2.3 cm, xy error 0.7 mm
+   learned grasp (GR-ConvNet): quality 1.02, 28 mm from the analytic point, object 3.3 cm between the fingers
+   slip 15 mm -> squeeze harder: 2.5 N
+   weight 3.82 N -> put down, grip again at 10.0 N
+   force/torque: mass 390 g, centre of mass 1.7 cm from the grasp point
+   re-grasp 1.7 cm closer to the centre of mass
+   force/torque: mass 390 g, centre of mass 0.0 cm from the grasp point
+   PICK SUCCESS (rose 8.2 cm, peak finger force 5.0 N)
+   PLACE SUCCESS (off target 1.1 cm, tilt 0 deg)
+48. cup (level 3): seen as cup (0.97), top 7.6 cm, width 4.6 cm, compact, grasp at 3.5 cm, xy error 2.4 mm
+   learned grasp (GR-ConvNet): quality 0.30, 16 mm from the analytic point, object 4.9 cm between the fingers
+   weight 0.19 N -> put down, grip again at 1.2 N
+   force/torque: mass 20 g, centre of mass 2.0 cm from the grasp point
+   re-grasp 2.0 cm closer to the centre of mass
+   force/torque: mass 20 g, centre of mass 0.1 cm from the grasp point
+   PICK SUCCESS (rose 9.0 cm, peak finger force 0.6 N)
+   PLACE SUCCESS (off target 0.2 cm, tilt 1 deg)
+49. star (level 4): seen as star (0.94), top 2.6 cm, width 4.4 cm, compact, grasp at 2.1 cm, xy error 2.1 mm
+   learned grasp (GR-ConvNet): quality 0.89, 17 mm from the analytic point, object 3.6 cm between the fingers
+   slip 12 mm -> squeeze harder: 2.5 N
+   weight 1.18 N -> put down, grip again at 7.1 N
+   force/torque: mass 120 g, centre of mass 2.4 cm from the grasp point
+   re-grasp 2.4 cm closer to the centre of mass
+   force/torque: mass 52 g, centre of mass 0.2 cm from the grasp point
+   PICK SUCCESS (rose 8.3 cm, peak finger force 8.4 N)
+   PLACE FAILED (off target 1.8 cm, tilt 49 deg)
+50. dumbbell (level 4): seen as dumbbell (0.98), top 4.6 cm, width 3.3 cm, elongated, grasp at 2.3 cm, xy error 4.1 mm
+   learned grasp (GR-ConvNet): quality 1.09, 27 mm from the analytic point, object 4.0 cm between the fingers
+   slip 18 mm -> squeeze harder: 2.5 N
+   slip 11 mm -> squeeze harder: 6.2 N
+   slip 7 mm -> squeeze harder: 10.0 N
+   slipping at 10.0 N, no stronger grip allowed
+   pick failed: object slips
+51. mug (level 4): seen as mug (0.96), top 7.6 cm, width 5.9 cm, compact, grasp at 3.5 cm, xy error 2.5 mm
+   learned grasp (GR-ConvNet): quality 0.94, 30 mm from the analytic point, object 2.2 cm between the fingers
+   weight 1.17 N -> put down, grip again at 7.0 N
+   force/torque: mass 120 g, centre of mass 2.4 cm from the grasp point
+   re-grasp 2.4 cm closer to the centre of mass
+   force/torque: mass 120 g, centre of mass 0.1 cm from the grasp point
+   PICK SUCCESS (rose 8.5 cm, peak finger force 3.5 N)
+   PLACE SUCCESS (off target 0.7 cm, tilt 2 deg)
+52. l_bracket (level 4): seen as l_bracket (0.96), top 3.0 cm, width 5.7 cm, elongated, grasp at 2.1 cm, xy error 14.3 mm
+   learned grasp (GR-ConvNet): quality 1.10, 46 mm from the analytic point, object 2.6 cm between the fingers
+   weight 0.88 N -> put down, grip again at 5.3 N
+   force/torque: mass 90 g, centre of mass 3.9 cm from the grasp point
+   re-grasp 3.9 cm closer to the centre of mass
+   force/torque: mass 522 g, centre of mass 0.2 cm from the grasp point
+   slipped 68 mm while lifting -> put down, grip 10.0 N, lift again
+   PICK FAILED (rose 0.1 cm, peak finger force 12.4 N)
+53. rock (level 4): seen as rock (0.96), top 2.6 cm, width 2.5 cm, elongated, grasp at 2.1 cm, xy error 4.8 mm
+   learned grasp (GR-ConvNet): quality 0.83, 12 mm from the analytic point, object 2.4 cm between the fingers
+   slip 17 mm -> squeeze harder: 2.5 N
+   weight 0.60 N -> put down, grip again at 3.6 N
+   force/torque: mass 18 g, centre of mass 3.4 cm from the grasp point
+   re-grasp 3.4 cm closer to the centre of mass
+   force/torque: mass 150 g, centre of mass 2.1 cm from the grasp point
+   PICK SUCCESS (rose 8.2 cm, peak finger force 6.5 N)
+   PLACE SUCCESS (off target 0.7 cm, tilt 4 deg)
+54. pyramid (level 4): seen as pyramid (0.97), top 4.7 cm, width 4.7 cm, compact, grasp at 2.4 cm, xy error 2.6 mm
+   learned grasp (GR-ConvNet): quality 0.54, 18 mm from the analytic point, object 5.1 cm between the fingers
+   slip 15 mm -> squeeze harder: 2.5 N
+   slip 13 mm -> squeeze harder: 6.2 N
+   force/torque: mass 100 g, centre of mass 2.1 cm from the grasp point
+   re-grasp 2.1 cm closer to the centre of mass
+   force/torque: mass 100 g, centre of mass 0.1 cm from the grasp point
+   PICK SUCCESS (rose 8.4 cm, peak finger force 4.1 N)
+   PLACE SUCCESS (off target 0.6 cm, tilt 3 deg)
+55. wedge (level 4): seen as wedge (0.96), top 4.6 cm, width 5.5 cm, elongated, grasp at 2.3 cm, xy error 22.5 mm
+   learned grasp (GR-ConvNet): quality 1.12, 14 mm from the analytic point, object 4.6 cm between the fingers
+   slip 10 mm -> squeeze harder: 2.5 N
+   weight 0.98 N -> put down, grip again at 5.9 N
+   force/torque: mass 100 g, centre of mass 0.5 cm from the grasp point
+   PICK SUCCESS (rose 8.8 cm, peak finger force 2.9 N)
+   PLACE SUCCESS (off target 0.6 cm, tilt 3 deg)
+56. banana (level 4): seen as banana (0.97), top 3.0 cm, width 3.7 cm, elongated, grasp at 2.1 cm, xy error 2.8 mm
+   learned grasp (GR-ConvNet): quality 1.01, 15 mm from the analytic point, object 2.8 cm between the fingers
+   weight 1.18 N -> put down, grip again at 7.1 N
+   force/torque: mass 120 g, centre of mass 0.0 cm from the grasp point
+   PICK SUCCESS (rose 8.6 cm, peak finger force 5.5 N)
+   PLACE SUCCESS (off target 0.6 cm, tilt 3 deg)
+57. ring (level 4): seen as ring (0.95), top 1.8 cm, width 4.5 cm, compact, grasp at 2.1 cm, xy error 1.6 mm
+   learned grasp (GR-ConvNet): quality 1.04, 17 mm from the analytic point, object 4.4 cm between the fingers
+   weight 0.78 N -> put down, grip again at 4.7 N
+   force/torque: mass 80 g, centre of mass 2.1 cm from the grasp point
+   re-grasp 2.1 cm closer to the centre of mass
+   force/torque: mass 80 g, centre of mass 0.0 cm from the grasp point
+   PICK SUCCESS (rose 8.8 cm, peak finger force 2.8 N)
+   PLACE SUCCESS (off target 0.6 cm, tilt 4 deg)
+==========================================================================================
+object        lvl   n recognised picked placed crushed re-grasp grip N       mass g
+cube            1   3          3      3      3       0        2    2.9        50/50
+can             1   3          3      3      3       0        3    2.9        50/50
+bottle          1   3          3      1      1       0        2    4.0        70/36
+marker          2   3          3      3      3       0        0    1.2        20/20
+ball            2   3          3      0      0       0        3   10.0         0/40
+bar             2   3          3      3      3       0        3    3.5        60/60
+lying_can       2   3          3      0      0       0        3   10.0         0/50
+heavy           3   3          3      3      3       0        2   10.0      600/600
+weighted_bar    3   3          3      3      3       0        3   10.0      390/390
+cup             3   3          3      3      3       0        3    1.2        20/20
+star            4   3          3      2      1       0        3    8.0      105/120
+dumbbell        4   3          3      1      0       0        2   10.0      210/420
+mug             4   3          3      3      3       0        3    7.0      120/120
+l_bracket       4   3          3      2      2       0        3    6.9       234/90
+rock            4   3          3      3      3       0        1    7.1      150/150
+pyramid         4   3          3      3      3       0        3    6.0      100/100
+wedge           4   3          3      3      3       0        2    6.0      100/100
+banana          4   3          3      3      3       0        2    7.1      120/120
+ring            4   3          3      3      3       0        2    4.7        80/80
+total 57 trials: recognised 57, picked 45, placed 43, crushed 0
+failures by stage: ik 1, lift 10, place 2, slip 1
+(mass g = measured/true)
+saved: results/yolo_learned.csv

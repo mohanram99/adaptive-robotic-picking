@@ -1,0 +1,26 @@
+fingertip 13.5 cm from the wrist | scan height 0.14 m, 2 views | gripper max 10 N, opening 7.0 cm
+detector yolo | force adaptive | centre-of-mass re-grasp off
+1. weighted_bar (level 3): seen as weighted_bar (0.96), top 4.6 cm, width 2.9 cm, elongated, grasp at 2.3 cm, xy error 2.8 mm
+   slip 16 mm -> squeeze harder: 2.5 N
+   weight 2.93 N -> put down, grip again at 10.0 N
+   force/torque: mass 390 g, centre of mass 4.0 cm from the grasp point
+   PICK SUCCESS (rose 8.0 cm, peak finger force 5.1 N)
+   PLACE SUCCESS (off target 0.6 cm, tilt 1 deg)
+2. weighted_bar (level 3): seen as weighted_bar (0.95), top 4.6 cm, width 2.9 cm, elongated, grasp at 2.3 cm, xy error 2.3 mm
+   slip 10 mm -> squeeze harder: 2.5 N
+   weight 2.73 N -> put down, grip again at 10.0 N
+   force/torque: mass 389 g, centre of mass 4.7 cm from the grasp point
+   PICK SUCCESS (rose 7.6 cm, peak finger force 5.0 N)
+   PLACE SUCCESS (off target 1.5 cm, tilt 2 deg)
+3. weighted_bar (level 3): seen as weighted_bar (0.96), top 4.6 cm, width 2.9 cm, elongated, grasp at 2.3 cm, xy error 0.7 mm
+   slip 9 mm -> squeeze harder: 2.5 N
+   weight 2.83 N -> put down, grip again at 10.0 N
+   force/torque: mass 390 g, centre of mass 4.5 cm from the grasp point
+   PICK SUCCESS (rose 7.7 cm, peak finger force 5.0 N)
+   PLACE SUCCESS (off target 1.3 cm, tilt 1 deg)
+==========================================================================================
+object        lvl   n recognised picked placed crushed re-grasp grip N       mass g
+weighted_bar    3   3          3      3      3       0        0   10.0      390/390
+total 3 trials: recognised 3, picked 3, placed 3, crushed 0
+(mass g = measured/true)
+saved: results/no_com.csv

@@ -1,0 +1,182 @@
+fingertip 13.5 cm from the wrist | scan height 0.14 m, 2 views | gripper max 10 N, opening 7.0 cm
+detector yolo | force adaptive | centre-of-mass re-grasp on
+1. cube (level 1): seen as cube (0.93), top 4.6 cm, width 3.8 cm, compact, grasp at 2.3 cm, xy error 1.6 mm
+   weight 0.49 N -> put down, grip again at 2.9 N
+   force/torque: mass 50 g, centre of mass 0.9 cm from the grasp point
+   PICK SUCCESS (rose 8.8 cm, peak finger force 1.5 N)
+   PLACE SUCCESS (off target 0.6 cm, tilt 2 deg)
+2. can (level 1): seen as can (0.96), top 6.6 cm, width 4.4 cm, compact, grasp at 3.1 cm, xy error 2.1 mm
+   weight 0.49 N -> put down, grip again at 2.9 N
+   force/torque: mass 50 g, centre of mass 0.7 cm from the grasp point
+   PICK SUCCESS (rose 8.8 cm, peak finger force 1.5 N)
+   PLACE SUCCESS (off target 0.5 cm, tilt 2 deg)
+3. bottle (level 1): seen as bottle (0.96), top 10.3 cm, width 3.9 cm, compact, grasp at 4.6 cm, xy error 2.7 mm
+   weight 0.35 N -> put down, grip again at 2.1 N
+   force/torque: mass 36 g, centre of mass 0.4 cm from the grasp point
+   PICK SUCCESS (rose 8.9 cm, peak finger force 1.1 N)
+   PLACE SUCCESS (off target 0.6 cm, tilt 3 deg)
+4. marker (level 2): seen as marker (0.97), top 9.6 cm, width 2.2 cm, compact, grasp at 4.3 cm, xy error 2.5 mm
+   weight 0.19 N -> put down, grip again at 1.2 N
+   force/torque: mass 20 g, centre of mass 0.6 cm from the grasp point
+   PICK SUCCESS (rose 8.9 cm, peak finger force 0.6 N)
+   PLACE SUCCESS (off target 0.4 cm, tilt 2 deg)
+5. ball (level 2): seen as ball (0.93), top 5.4 cm, width 3.6 cm, compact, grasp at 2.6 cm, xy error 4.6 mm
+   weight 0.39 N -> put down, grip again at 2.3 N
+   force/torque: mass 40 g, centre of mass 1.1 cm from the grasp point
+   PICK SUCCESS (rose 8.7 cm, peak finger force 1.2 N)
+   PLACE SUCCESS (off target 1.3 cm, tilt 36 deg)
+6. bar (level 2): seen as bar (0.88), top 3.6 cm, width 3.0 cm, elongated, grasp at 2.1 cm, xy error 6.9 mm
+   weight 0.58 N -> put down, grip again at 3.5 N
+   force/torque: mass 60 g, centre of mass 1.2 cm from the grasp point
+   re-grasp 1.2 cm closer to the centre of mass
+   force/torque: mass 60 g, centre of mass 0.4 cm from the grasp point
+   PICK SUCCESS (rose 8.8 cm, peak finger force 1.9 N)
+   PLACE SUCCESS (off target 0.6 cm, tilt 2 deg)
+7. lying_can (level 2): seen as lying_can (0.96), top 4.6 cm, width 3.5 cm, elongated, grasp at 2.3 cm, xy error 3.5 mm
+   weight 0.49 N -> put down, grip again at 2.9 N
+   force/torque: mass 50 g, centre of mass 0.3 cm from the grasp point
+   PICK SUCCESS (rose 8.6 cm, peak finger force 1.5 N)
+   PLACE SUCCESS (off target 1.0 cm, tilt 1 deg)
+8. heavy (level 3): seen as heavy (0.96), top 5.1 cm, width 4.3 cm, compact, grasp at 2.5 cm, xy error 2.4 mm
+   slip 18 mm -> squeeze harder: 2.5 N
+   slip 12 mm -> squeeze harder: 6.2 N
+   weight 5.88 N -> put down, grip again at 10.0 N
+   force/torque: mass 600 g, centre of mass 0.6 cm from the grasp point
+   PICK SUCCESS (rose 8.0 cm, peak finger force 5.0 N)
+   PLACE SUCCESS (off target 1.2 cm, tilt 1 deg)
+9. weighted_bar (level 3): seen as weighted_bar (0.96), top 4.6 cm, width 2.9 cm, elongated, grasp at 2.3 cm, xy error 2.8 mm
+   slip 16 mm -> squeeze harder: 2.5 N
+   weight 2.93 N -> put down, grip again at 10.0 N
+   force/torque: mass 390 g, centre of mass 4.0 cm from the grasp point
+   re-grasp 4.0 cm closer to the centre of mass
+   force/torque: mass 390 g, centre of mass 0.1 cm from the grasp point
+   PICK SUCCESS (rose 8.5 cm, peak finger force 5.1 N)
+   PLACE SUCCESS (off target 0.9 cm, tilt 1 deg)
+10. cup (level 3): seen as cup (0.96), top 7.6 cm, width 4.6 cm, compact, grasp at 3.5 cm, xy error 2.5 mm
+   weight 0.19 N -> put down, grip again at 1.2 N
+   force/torque: mass 20 g, centre of mass 0.8 cm from the grasp point
+   PICK SUCCESS (rose 8.8 cm, peak finger force 0.6 N)
+   PLACE SUCCESS (off target 0.4 cm, tilt 1 deg)
+11. cube (level 1): seen as cube (0.95), top 4.6 cm, width 3.9 cm, compact, grasp at 2.3 cm, xy error 2.3 mm
+   weight 0.49 N -> put down, grip again at 2.9 N
+   force/torque: mass 50 g, centre of mass 0.9 cm from the grasp point
+   PICK SUCCESS (rose 8.8 cm, peak finger force 1.5 N)
+   PLACE SUCCESS (off target 0.6 cm, tilt 2 deg)
+12. can (level 1): seen as can (0.96), top 6.6 cm, width 4.4 cm, compact, grasp at 3.1 cm, xy error 2.0 mm
+   weight 0.49 N -> put down, grip again at 2.9 N
+   force/torque: mass 50 g, centre of mass 1.0 cm from the grasp point
+   PICK SUCCESS (rose 8.8 cm, peak finger force 1.5 N)
+   PLACE SUCCESS (off target 0.6 cm, tilt 2 deg)
+13. bottle (level 1): seen as bottle (0.96), top 10.3 cm, width 3.9 cm, compact, grasp at 4.6 cm, xy error 2.9 mm
+   no reachable grasp
+14. marker (level 2): seen as marker (0.95), top 9.6 cm, width 2.2 cm, compact, grasp at 4.3 cm, xy error 2.4 mm
+   weight 0.19 N -> put down, grip again at 1.2 N
+   force/torque: mass 20 g, centre of mass 0.6 cm from the grasp point
+   PICK SUCCESS (rose 9.0 cm, peak finger force 0.6 N)
+   PLACE SUCCESS (off target 0.3 cm, tilt 3 deg)
+15. ball (level 2): seen as ball (0.94), top 5.4 cm, width 3.8 cm, compact, grasp at 2.6 cm, xy error 3.6 mm
+   weight 0.39 N -> put down, grip again at 2.3 N
+   force/torque: mass 40 g, centre of mass 0.8 cm from the grasp point
+   PICK SUCCESS (rose 8.8 cm, peak finger force 1.2 N)
+   PLACE SUCCESS (off target 1.2 cm, tilt 35 deg)
+16. bar (level 2): seen as bar (0.96), top 3.6 cm, width 2.9 cm, elongated, grasp at 2.1 cm, xy error 0.8 mm
+   weight 0.59 N -> put down, grip again at 3.5 N
+   force/torque: mass 60 g, centre of mass 0.2 cm from the grasp point
+   PICK SUCCESS (rose 8.8 cm, peak finger force 1.8 N)
+   PLACE SUCCESS (off target 0.6 cm, tilt 1 deg)
+17. lying_can (level 2): seen as lying_can (0.98), top 4.6 cm, width 3.6 cm, elongated, grasp at 2.3 cm, xy error 2.3 mm
+   weight 0.49 N -> put down, grip again at 2.9 N
+   force/torque: mass 50 g, centre of mass 0.1 cm from the grasp point
+   PICK SUCCESS (rose 8.8 cm, peak finger force 1.5 N)
+   PLACE FAILED (off target 4.9 cm, tilt 1 deg)
+18. heavy (level 3): seen as heavy (0.96), top 5.1 cm, width 4.3 cm, compact, grasp at 2.5 cm, xy error 2.4 mm
+   slip 16 mm -> squeeze harder: 2.5 N
+   slip 10 mm -> squeeze harder: 6.2 N
+   weight 5.88 N -> put down, grip again at 10.0 N
+   force/torque: mass 600 g, centre of mass 0.6 cm from the grasp point
+   PICK SUCCESS (rose 7.8 cm, peak finger force 5.0 N)
+   PLACE SUCCESS (off target 1.7 cm, tilt 1 deg)
+19. weighted_bar (level 3): seen as weighted_bar (0.95), top 4.6 cm, width 2.9 cm, elongated, grasp at 2.3 cm, xy error 2.3 mm
+   slip 10 mm -> squeeze harder: 2.5 N
+   weight 2.73 N -> put down, grip again at 10.0 N
+   force/torque: mass 389 g, centre of mass 4.7 cm from the grasp point
+   re-grasp 4.7 cm closer to the centre of mass
+   force/torque: mass 390 g, centre of mass 0.1 cm from the grasp point
+   PICK SUCCESS (rose 8.1 cm, peak finger force 5.0 N)
+   PLACE SUCCESS (off target 0.9 cm, tilt 1 deg)
+20. cup (level 3): seen as cup (0.96), top 7.6 cm, width 4.6 cm, compact, grasp at 3.5 cm, xy error 2.5 mm
+   weight 0.19 N -> put down, grip again at 1.2 N
+   force/torque: mass 20 g, centre of mass 0.9 cm from the grasp point
+   PICK SUCCESS (rose 9.0 cm, peak finger force 0.6 N)
+   PLACE SUCCESS (off target 0.5 cm, tilt 1 deg)
+21. cube (level 1): seen as cube (0.94), top 4.6 cm, width 3.9 cm, compact, grasp at 2.3 cm, xy error 2.2 mm
+   weight 0.49 N -> put down, grip again at 2.9 N
+   force/torque: mass 50 g, centre of mass 0.8 cm from the grasp point
+   PICK SUCCESS (rose 8.9 cm, peak finger force 1.5 N)
+   PLACE SUCCESS (off target 0.6 cm, tilt 2 deg)
+22. can (level 1): seen as can (0.96), top 6.6 cm, width 4.4 cm, compact, grasp at 3.1 cm, xy error 2.4 mm
+   weight 0.49 N -> put down, grip again at 2.9 N
+   force/torque: mass 50 g, centre of mass 0.7 cm from the grasp point
+   PICK SUCCESS (rose 8.8 cm, peak finger force 1.5 N)
+   PLACE SUCCESS (off target 0.6 cm, tilt 2 deg)
+23. bottle (level 1): seen as bottle (0.93), top 10.3 cm, width 3.9 cm, compact, grasp at 4.6 cm, xy error 2.3 mm
+   weight 0.35 N -> put down, grip again at 2.1 N
+   force/torque: mass 36 g, centre of mass 0.3 cm from the grasp point
+   PICK SUCCESS (rose 8.8 cm, peak finger force 1.1 N)
+   PLACE SUCCESS (off target 0.6 cm, tilt 2 deg)
+24. marker (level 2): seen as marker (0.85), top 9.6 cm, width 2.2 cm, compact, grasp at 4.3 cm, xy error 2.2 mm
+   weight 0.19 N -> put down, grip again at 1.2 N
+   force/torque: mass 20 g, centre of mass 0.5 cm from the grasp point
+   PICK SUCCESS (rose 8.9 cm, peak finger force 0.6 N)
+   PLACE SUCCESS (off target 0.3 cm, tilt 2 deg)
+25. ball (level 2): seen as ball (0.94), top 5.4 cm, width 3.8 cm, compact, grasp at 2.6 cm, xy error 3.3 mm
+   weight 0.39 N -> put down, grip again at 2.3 N
+   force/torque: mass 40 g, centre of mass 1.1 cm from the grasp point
+   PICK SUCCESS (rose 8.7 cm, peak finger force 1.2 N)
+   PLACE SUCCESS (off target 1.2 cm, tilt 27 deg)
+26. bar (level 2): seen as bar (0.95), top 3.6 cm, width 2.9 cm, elongated, grasp at 2.1 cm, xy error 1.3 mm
+   weight 0.59 N -> put down, grip again at 3.5 N
+   force/torque: mass 60 g, centre of mass 0.6 cm from the grasp point
+   PICK SUCCESS (rose 8.8 cm, peak finger force 1.8 N)
+   PLACE SUCCESS (off target 0.6 cm, tilt 2 deg)
+27. lying_can (level 2): seen as lying_can (0.96), top 4.6 cm, width 3.7 cm, elongated, grasp at 2.3 cm, xy error 1.2 mm
+   weight 0.49 N -> put down, grip again at 2.9 N
+   force/torque: mass 50 g, centre of mass 0.4 cm from the grasp point
+   PICK SUCCESS (rose 8.8 cm, peak finger force 1.5 N)
+   PLACE FAILED (off target 4.7 cm, tilt 1 deg)
+28. heavy (level 3): seen as heavy (0.96), top 5.1 cm, width 4.4 cm, compact, grasp at 2.5 cm, xy error 2.2 mm
+   slip 16 mm -> squeeze harder: 2.5 N
+   slip 10 mm -> squeeze harder: 6.2 N
+   weight 5.88 N -> put down, grip again at 10.0 N
+   force/torque: mass 600 g, centre of mass 0.6 cm from the grasp point
+   PICK SUCCESS (rose 7.7 cm, peak finger force 5.0 N)
+   PLACE SUCCESS (off target 1.1 cm, tilt 1 deg)
+29. weighted_bar (level 3): seen as weighted_bar (0.96), top 4.6 cm, width 2.9 cm, elongated, grasp at 2.3 cm, xy error 0.7 mm
+   slip 9 mm -> squeeze harder: 2.5 N
+   weight 2.83 N -> put down, grip again at 10.0 N
+   force/torque: mass 390 g, centre of mass 4.5 cm from the grasp point
+   re-grasp 4.5 cm closer to the centre of mass
+   force/torque: mass 390 g, centre of mass 0.0 cm from the grasp point
+   PICK SUCCESS (rose 8.2 cm, peak finger force 5.0 N)
+   PLACE SUCCESS (off target 1.1 cm, tilt 0 deg)
+30. cup (level 3): seen as cup (0.96), top 7.6 cm, width 4.6 cm, compact, grasp at 3.5 cm, xy error 2.4 mm
+   weight 0.19 N -> put down, grip again at 1.2 N
+   force/torque: mass 20 g, centre of mass 0.9 cm from the grasp point
+   PICK SUCCESS (rose 9.0 cm, peak finger force 0.6 N)
+   PLACE SUCCESS (off target 0.3 cm, tilt 1 deg)
+==========================================================================================
+object        lvl   n recognised picked placed crushed re-grasp grip N       mass g
+cube            1   3          3      3      3       0        0    2.9        50/50
+can             1   3          3      3      3       0        0    2.9        50/50
+bottle          1   3          3      2      2       0        0    1.4        36/36
+marker          2   3          3      3      3       0        0    1.2        20/20
+ball            2   3          3      3      3       0        0    2.3        40/40
+bar             2   3          3      3      3       0        1    3.5        60/60
+lying_can       2   3          3      3      1       0        0    2.9        50/50
+heavy           3   3          3      3      3       0        0   10.0      600/600
+weighted_bar    3   3          3      3      3       0        3   10.0      390/390
+cup             3   3          3      3      3       0        0    1.2        20/20
+total 30 trials: recognised 30, picked 29, placed 27, crushed 0
+failures by stage: ik 1, place 2
+(mass g = measured/true)
+saved: results/Sim_new.csv

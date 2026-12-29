@@ -1,0 +1,21 @@
+fingertip 13.5 cm from the wrist | scan height 0.14 m, 2 views | gripper max 10 N, opening 7.0 cm
+detector yolo | force fixed 10.0 N | centre-of-mass re-grasp on
+1. cup (level 3): seen as cup (0.96), top 7.6 cm, width 4.6 cm, compact, grasp at 3.5 cm, xy error 2.5 mm
+   force/torque: mass 20 g, centre of mass 1.0 cm from the grasp point
+   PICK SUCCESS (rose 8.8 cm, peak finger force 5.0 N)
+   PLACE SUCCESS (off target 0.3 cm, tilt 2 deg)
+2. cup (level 3): seen as cup (0.96), top 7.6 cm, width 4.6 cm, compact, grasp at 3.5 cm, xy error 2.6 mm
+   force/torque: mass 20 g, centre of mass 1.1 cm from the grasp point
+   PICK SUCCESS (rose 9.0 cm, peak finger force 5.0 N)
+   PLACE SUCCESS (off target 0.3 cm, tilt 1 deg)
+3. cup (level 3): seen as cup (0.96), top 7.6 cm, width 4.6 cm, compact, grasp at 3.5 cm, xy error 2.4 mm
+   force/torque: mass 20 g, centre of mass 1.1 cm from the grasp point
+   PICK SUCCESS (rose 9.0 cm, peak finger force 5.0 N)
+   PLACE SUCCESS (off target 0.2 cm, tilt 1 deg)
+==========================================================================================
+object        lvl   n recognised picked placed crushed re-grasp grip N       mass g
+cup             3   3          3      3      0       3        0   10.0        20/20
+total 3 trials: recognised 3, picked 3, placed 0, crushed 3
+failures by stage: crushed 3
+(mass g = measured/true)
+saved: results/fixed_10N.csv
