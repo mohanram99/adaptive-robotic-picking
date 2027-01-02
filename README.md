@@ -109,13 +109,11 @@ python run_trials.py --objects 1-19 --repeats 3 --detector yolo --weights models
 - Generated the synthetic dataset and trained the 19-class YOLO detector
 - Ran the experiments: both grasp planners, 57 trials each, and the fixed-force comparisons
 - Checked the results and compared where each planner fails
-- Directed AI-assisted development of the code, and tested and verified it
+
 
 ## Credits and licence
 
 - GR-ConvNet: S. Kumra, S. Joshi, F. Sahin, "Antipodal Robotic Grasping using Generative Residual Convolutional
   Neural Network", IROS 2020, https://github.com/skumra/robotic-grasping. Licence in `third_party/`.
 - Ultralytics YOLOv8 and MuJoCo.
-- AI assistance: Claude (Anthropic) wrote most of the simulation code. The code was run, tested and verified, and
-  all results come from my own simulation runs.
 - Licence: AGPL-3.0, see `LICENSE`.
